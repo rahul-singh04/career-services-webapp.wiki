@@ -11,12 +11,12 @@
 3. Discuss the scope of the project
 
 ### Attendees
-Jatin Arora
-Nithin
-Rahul Singh
-Vaishali Bansal
-Yang Liu
-Vignesh Pugazhendhi
+* Jatin Arora
+* Nithin
+* Rahul Singh
+* Vaishali Bansal
+* Yang Liu
+* Vignesh Pugazhendhi
 
 [MinutesMeeting0](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_0_07-08-23.pdf)
 
@@ -32,12 +32,12 @@ Vignesh Pugazhendhi
 3. Assign roles to the dev team members
 
 ### Attendees
-Jatin Arora
-Nithin
-Rahul Singh
-Vaishali Bansal
-Yang Liu
-Vignesh Pugazhendhi
+* Jatin Arora
+* Nithin
+* Rahul Singh
+* Vaishali Bansal
+* Yang Liu
+* Vignesh Pugazhendhi
 
 [MinutesMeeting1](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_1_07-09-23.pdf)
 
@@ -53,11 +53,12 @@ Vignesh Pugazhendhi
 2. Frontend progress update
 
 ### Attendees
-Jatin Arora
-Nithin
-Rahul Singh
-Vaishali Bansal
-Yang Liu
-Vignesh Pugazhendhi
+* Jatin Arora
+* Nithin
+* Rahul Singh
+* Vaishali Bansal
+* Yang Liu
+* Vignesh Pugazhendhi
+
 [MinutesMeeting2](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_2_07-10-23.pdf)
 
