@@ -60,7 +60,7 @@ As an employee, I want to post my job openings in the public panel with detailed
 
 - Yang Liu : Working on the development of Backend and working on documentation and maintaining the  Github repository.
 
-- Vignesh : 
+- Vignesh : Working on the Documentation and taking minutes. 
 
 ## Open Issues or plan for Next sprint
  In this round of sprints, we confirmed the important requirements of the project as user stories, formulated technical approaches suitable for our team and built a basic system platform. 
