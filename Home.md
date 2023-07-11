@@ -16,7 +16,7 @@ To this end, the Agile development method will be applied to this project. By ad
  >> - Jatin Arora (jatin51997): Back End, Handling Software Process, 
  >> - Yang Liu: Back End, Documentation, 
  >> - Vaishali: Front End, Documentation, 
- >> - Vignesh: Documentation, Taking Minutes, 
+ >> - Vignesh: Documentation, Taking Minutes, Back End
 ## Project Approach and Technology Stack
 ### Agile Methodology
 Agile Methodology based on development within a short span of time as we have only four sprints to complete this project. Software is developed in increment so changes can be done quickly and it focuses on interaction over tools, maintaining simplicity with minimum documentation. 
@@ -54,7 +54,7 @@ As an employee, I want to post my job openings in the public panel with detailed
 
 - Nithin : Working on the front end and documentation and maintaining communication with TA for any kind of doubts or to book appointments for POD.
 
-- Rahul Singh : Working on the development of backend and acting as project manager to coordinate with everyone and helped in dividing the tasks according to team member’s knowledge.
+- Rahul Singh : Working on the development of Frontend and acting as project manager to coordinate with everyone and helped in dividing the tasks according to team member’s knowledge.
 
 - Vaishali bansal : Working on the development of front end  and  actively worked on documentation.
 
