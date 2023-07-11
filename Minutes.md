@@ -11,9 +11,9 @@
 3. Discuss the scope of the project
 
 ### Attendees
-
-
-
+[minutes meeting 1](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_0_07-08-23.pdf)
+[minutes meeting 2](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_1_07-09-23.pdf)
+[minutes meeting 3](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/blob/master/minutes/Error404_sprint1_2_07-10-23.pdf)
 
 
 
