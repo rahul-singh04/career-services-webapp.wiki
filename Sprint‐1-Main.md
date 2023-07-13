@@ -34,34 +34,35 @@ We chose the younger Node.js Express framework. It can respond to front-end requ
 As data storage, we decided to use Mongodb as our database. Compared with other databases, its document structure storage method ensures easier access to data. With the built-in distributed file system GridFS, MongoDB can satisfy fast range queries on large data sets. In addition, the sharding design capability of MongoDB can support a maximum of about 20 petabytes, which is enough to support general applications.
 
 ## User Stories Backlog
-### 1. Student sign up:
-As a student who is looking for a job, I want to create my account by entering my details. On clicking the sign up button on the homepage, I can enter details such as Full name, email address and phone number. In this way, the website will check the details and store user data in the database.
+### 1. Student sign-up:
+As a student who is looking for a job, I want to create my account so that I can have the access to browse job postings on this platform.
 
-### 2. Employee login: 
-As an employee, I want to login to the application by clicking the login button on the home page and entering Email id and Password. The system then verifies credentials and if valid, I can proceed. 
-
-
-### 3. Students upload portfolio:
+### 2. Students upload portfolios:
 As a graduate student who is about to graduate, after creating my account, I want to edit my portfolio to update my information with new skills or project experiences so that employees will see my new abilities and make me more competitive.
  
-### 4. Admin verify job posts:
+### 3. Admin verifies job posts:
 As a system admin, I want to verify and post each job offer that was added by employees so that students can see the newest job posts and choose to apply.
 
-### 5. Employee post job openings:
+### 4. Employer post job openings:
 As an employee, I want to post my job openings in the public panel with detailed descriptions so that students or job seekers can view on their sides and apply if they are interested. 
 
 ## Task breakdown 
-- Jatin Arora : Working on the development of the backend and noted  the time duration of our meetings and documentation.
+1. Student sign-up:
+* As a student, I want to click a button on the homepage so that I can enter the account creation page. 
+* As a student who is creating my account, I want to enter as much information about myself as possible so that I can show fully my ability.
 
-- Nithin : Working on the front end and documentation and maintaining communication with TA for any kind of doubts or to book appointments for POD.
+2. Students upload portfolios:
+* As a student, I want to click an edit button so that I can modify my portfolio to update my new information and show my new skills
+* As a student, I want to change my profile picture to show my personality.
 
-- Rahul Singh : Working on the development of Frontend and acting as project manager to coordinate with everyone and helped in dividing the tasks according to team member’s knowledge.
+3. Admin verifies job posts:
+* As a system admin, I want to delete expired job postings so that avoiding unnecessary trouble and save more storage space.
+* As an admin, I want to check the job openings which are posted by employers in advance so that I can verify their authenticity and compliance with the standards for posting on this platform.
 
-- Vaishali bansal : Working on the development of front end  and  actively worked on documentation.
+4. Employer post job openings:
+* As an employer, I would like to be notified of the posting criteria prior to the official posting of the job posting.
+* As an employer, I want to add some industry-classified tags so that job seekers can search more accurately or know in advance. 
 
-- Yang Liu : Working on the development of Backend and working on documentation and maintaining the  Github repository.
-
-- Vignesh : Working on the Documentation and taking minutes. 
 
 ## Open Issues or plan for Next sprint
  In this round of sprints, we confirmed the important requirements of the project as user stories, formulated technical approaches suitable for our team and built a basic system platform. 
