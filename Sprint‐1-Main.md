@@ -67,8 +67,8 @@ As an employer, I want to see the students' or the job-seeker's profiles so that
 * As an employer, I want to add some industry-classified tags so that job seekers can search more accurately or know in advance. 
 
 5. Employer checks student's profile:
-As an employer, I want to click on a job seeker's avatar so that I can go to their homepage and browse their information and skills.
-As an employer, I would like to have a notification feature so I can interact with the desired candidate and give me the opportunity to learn more about him or her.
+* As an employer, I want to click on a job seeker's avatar so that I can go to their homepage and browse their information and skills.
+* As an employer, I would like to have a notification feature so I can interact with the desired candidate and give me the opportunity to learn more about him or her.
 
 ## Open Issues or plan for the Next sprint
  In this round of sprints, we confirmed the important requirements of the project as user stories, formulated technical approaches suitable for our team, and built a basic system platform. 
