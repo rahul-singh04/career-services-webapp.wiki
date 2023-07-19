@@ -18,12 +18,12 @@
 
 **Attendees**
 
-Jatin Arora
-Nithin Development 
-Rahul Singh Development
-Vaishali Bansal Development
-Yang Lui Development
-Vignesh Pugazhendhi
+* Jatin Arora
+* Nithin Development 
+* Rahul Singh Development
+* Vaishali Bansal Development
+* Yang Lui Development
+* Vignesh Pugazhendhi
 
 **Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ac08a23b-2f88-4127-83c5-baead8684592)
