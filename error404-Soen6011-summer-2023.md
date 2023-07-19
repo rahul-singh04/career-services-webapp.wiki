@@ -1,4 +1,3 @@
-# error404Soen6011summer2023
 ## Carrer Services application
  Career Services Applications will assist you with identifying employment opportunities from the Job Market as per the candidate's requirement.
  Moreover, it can assist individuals in reaching their employment goals, as well as supporting employers with their recruitment, retention, and skills development.
