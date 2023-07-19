@@ -2,21 +2,21 @@
 
 ***
 
-Meeting/Project Name: Scrum meeting #3
+**Meeting/Project Name: Scrum meeting #3**
 
-Date of Meeting: 07/13/2023
+**Date of Meeting: 07/13/2023**
 
-Start time: 10:00 PM
-End time: 11:05 PM
+**Start time: 10:00 PM**
+**End time: 11:05 PM**
 
-Meeting Objective
+**Meeting Objective**
 
 1. Discussion about design scalable backend architecture
 2. Discussion about using REST API vs GraphQL
 3. Discussion about designing scalable user profile API ( schema,fields for the schema, types of the fields )
 4. Discussion about designing resuable UI components and user
 
-Attendees
+**Attendees**
 
 Jatin Arora
 Nithin Development 
@@ -25,5 +25,5 @@ Vaishali Bansal Development
 Yang Lui Development
 Vignesh Pugazhendhi
 
-Meeting Agenda and Notes, Decisions, Issues
+**Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ac08a23b-2f88-4127-83c5-baead8684592)
