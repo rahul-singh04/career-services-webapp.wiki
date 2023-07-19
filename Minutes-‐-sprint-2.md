@@ -41,3 +41,25 @@
 
 **Start time: 10:00 PM**
 **End time: 10:40 PM**
+
+
+**# Meeting Objective**
+
+1. Test report of the last scrum meeting by vaishali
+2. Discussion on integration of the user profile API
+3. Discussion on Build resume API
+
+**Attendees**
+
+* Jatin Arora
+* Nithin Development 
+* Rahul Singh Development
+* Vaishali Bansal Development
+* Yang Lui Development
+* Vignesh Pugazhendhi
+
+**Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/e5c41785-7141-4625-adc7-c48f05abe6ee)
+
+
