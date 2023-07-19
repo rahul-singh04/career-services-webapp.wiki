@@ -128,3 +128,32 @@ End time: 10:40 PM
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/00f2bddf-7ab3-4a4f-bb55-8df049a06033)
 
 
+# **Meeting 7**
+
+***
+**Meeting/Project Name: Scrum meeting #7**
+
+**Date of Meeting: 07/18/2023**
+
+**Start time: 10:00 PM**
+**End time: 10:50 PM**
+
+
+**Meeting Objective**
+
+Discussion on the test report of the build resume integration
+Disussion on misleading libraries such as react-icons/LU
+
+**Attendees**
+
+* Jatin Arora
+* Nithin Development 
+* Rahul Singh Development
+* Vaishali Bansal Development
+* Yang Lui Development
+* Vignesh Pugazhendhi
+
+**Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/7586248b-c9e5-4967-b6a0-35756a0685e8)
+
