@@ -64,3 +64,36 @@
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/e5c41785-7141-4625-adc7-c48f05abe6ee)
 
 
+# **Meeting 4**
+
+***
+
+**Meeting/Project Name: Scrum meeting #5**
+
+**Date of Meeting: 07/15/2023**
+
+**Start time: 10:00 PM**
+**End time: 11:00 PM**
+
+**Meeting Objective**
+
+1. Test report of the last scrum meeting by vaishali
+2. Discussion on the brainstormed possibilities by all members for build resume API
+3. Discussion on designing jobs related APIs – create & update by employer, apply by user
+
+
+
+**Attendees**
+
+* Jatin Arora
+* Nithin Development 
+* Rahul Singh Development
+* Vaishali Bansal Development
+* Yang Lui Development
+* Vignesh Pugazhendhi
+
+**Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ad37783c-5487-4bdb-9689-069a2e943c09)
+
+
