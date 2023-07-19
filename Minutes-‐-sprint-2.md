@@ -27,3 +27,17 @@
 
 **Meeting Agenda and Notes, Decisions, Issues, expected actions for next sprint**
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ac08a23b-2f88-4127-83c5-baead8684592)
+
+
+
+
+**Meeting 4**
+
+***
+
+**Meeting/Project Name: Scrum meeting #4**
+
+**Date of Meeting: 07/14/2023**
+
+**Start time: 10:00 PM**
+**End time: 10:40 PM**
