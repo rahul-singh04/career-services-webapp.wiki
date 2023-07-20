@@ -140,10 +140,10 @@ Liuliu-09-17 / vaishu49
     <th>Counter measures</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Resume builder UI and API</td>
+    <td>In most languages, file writing can be blocking. Since we are implementing a 3rd party library, scaling the API can be intimidating.</td>
+    <td>Since this project is for academic purpose, probability of application stalling is very less</td>
+    <td>Bull queue approach can be used where by a new microprocess can be spawned to carry out the write operation</td>
   </tr>
   <tr>
     <td></td>
