@@ -29,21 +29,9 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
     <td>Candidate and employer profile UI and APIs</td>
     <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/51">#51</a></td>
     <td>
-        <ul>
-            <li>Code REST API to get/create/update user profile. By user, we mean both employer and candidate profile</li>
-            <li>Code resuable React.js UI Components for user profile (both employer and candidate)</li>
-            <li>Integrate user profile APIs, both employer and candidate, with frontnend</li>
-            <li>Prepare an internal QA test report for reference among developers</li>
-        </ul>
+      Candidate and user profile information
    </td>
-   <td>
-<ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
-</td>
+   <td></td>
   </tr>
 
   <tr>
