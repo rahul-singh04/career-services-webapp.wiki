@@ -29,7 +29,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
     <td>Candidate and employer profile UI and APIs</td>
     <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/51">#51</a></td>
     <td>
-      Candidate and user profile information
+As a candidate or employer, I should be able to edit my profile page as many times as I wish to.
    </td>
    <td></td>
   </tr>
@@ -44,15 +44,11 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
   </tr>
 
   <tr>
-    <td></td>
-    <td></td>
-    <td><a href=""></a></td>
+    <td>3.</td>
+    <td>Add jobs feature</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/57">#57</a></td>
     <td>
-        <ul>
-            <li> <a href=""></a> </li>
-            <li> <a href=""></a>                         
-            </li>
-        </ul>
+As an employer, I should be able to add jobs/openings for my company.
    </td>
 <td>
 <ul>
