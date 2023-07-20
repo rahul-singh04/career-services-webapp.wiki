@@ -26,7 +26,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
   <tr>
     <td>1.</td>
     <td></td>
-    <td><a href="">#7</a></td>
+    <td><a href=""></a></td>
     <td>
         <ul>
             <li> <a href=""></a> </li>
@@ -41,8 +41,8 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
 
   <tr>
     <td>2.</td>
-    <td>User Profile and custom dashboard</td>
-    <td><a href="">#8</a></td>
+    <td></td>
+    <td><a href=""></a></td>
     <td>
         <ul>
             <li> <a href=""></a> </li>
@@ -54,8 +54,8 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
   </tr>
 
   <tr>
-    <td>4.</td>
-    <td>Resume creation and management</td>
+    <td></td>
+    <td></td>
     <td><a href="">#10</a></td>
     <td>
         <ul>
