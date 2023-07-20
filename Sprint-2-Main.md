@@ -36,7 +36,13 @@ Task No. | Task description | Owner
 
 ## Open Issues and Plan for Next Sprint
 
-In this sprint, we finished the first two core features of this system which are for employers and candidates. While implementing these, we encountered a few issues such as build a resume from user profile (similar to that of linkedin) but we were able to close them. We reverse engineered linkedin completely and implemented this feature using 3rd party libraries.
+In this sprint, we finished the first two core features of this system which are for employers and candidates. While implementing these, we encountered a few issues such as build a resume from user profile (similar to that of linkedin) but we were able to close them. We reverse engineered linkedin completely and implemented this feature using 3rd party libraries. 
+
+Following are the open issues for the next sprint (sprint 3):
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/92
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/91
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/90
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/89
 
 For the next sprint, we planned to work on the next two features: Track the post by employers, and track applications by candidates, and the admin will manage all user profiles, postings, and tracking. We will also try to improve the corresponding interface for different user identities such as student, employee, and admin. After each member completes the assigned tasks, we will integrate each branch and test each function. According to the feedback of our results, we will do refactoring and adjustments for our next sprint. 
  
