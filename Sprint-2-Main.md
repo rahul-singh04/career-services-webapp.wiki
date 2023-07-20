@@ -22,36 +22,26 @@ As a system admin, I want to verify each job offer that was added by employees s
 As an admin, on my dashboard, I want to track the status and progress of job posts from both employers and candidates and monitor the whole employment activity.
 
 **  Task Breakdown  **
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6f552468-7fff-863d-72ad-7c37e9ac3181"><div dir="ltr" style="margin-left:0pt;" align="left">
 
- 1. Employer adds job openings: 
-* Create job detail forms for the employer to fill in the job description; [Nithin]
-* Link to backend database to store the information; [Jatin Arora]
-* Send the job posting to the admin. [Rahul Singh]
+Task No. | Task description | Owner
+-- | -- | --
+1 | Choose a scalable backend framework | All
+2 | Choose the network call mode, Rest API or GraphQL | All
+3 | Select the data storage method of user profile | All
+4 | Design reusable UI components | All
+5 | Design user profile sketch | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
+6 | Integration of user profile API | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
+7 | Decide build resume API | All
+8 | Reverse Engineering LinkedIn resume builder | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
+9 | Decide build job postings API | All
+10 | Test frontend and edge cases | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
+11 | Frontend and Backend Integration | Vignesh Pugazhendhi
+12 | Test resume builder and edge cases | Yang Liu / Vignesh Pugazhendhi
+13 | Correct usage of reactjs lib | Vignesh Pugazhendhi / Rahul Singh
+14 | Final testing for sprint 2 | All
 
-2. Employer checks student's profile:
-* Link candidates’ avatars to their profiles.[Rahul Singh]
-
-3. Employer track the job posting :
-* Update notification to employer’s end when the status of the job posting is changed; [Jatin Arora]
-* Display the notification; [Nithin]
-
-4. Candidate track application :
-* Leave a history record on the candidates’ homepage; [Vaishali Bansal]
-* Make the record real-time updatable for candidates to check the progress. [Jatin Arora]
-
-5. Admin manages users' profiles :
-* Create a page for admin that has information about both candidates and employers; [Vaishali Bansal]
-* Connect the front page with the backend database to update when new information is added. [Vignesh Pugazhendhi]
-
-6. Admin verifies job posts :
-* Define login/sign-up form style and develop CSS class; [Nithin]
-* Connect the admin page with a backend database to receive new job postings from employers; [Yang Liu]
-* Determine display specifications for job postings for verifying. [Rahul Singh]
-
-7. Admin manages job application tracks : 
-* Create an application track section on the admin front page; [Vaishali Bansal]
-* Link it with a database to show the application status from both employers and candidates. [Yang Liu]
-
+</div></b>
 **## Open issues and plan for next Sprint **
 
 In this sprint, we finished the first two core features of this system which are for employers and candidates. While implementing these, we encountered a few issues but we were able to close them and some issues status is open such as student resume upload API and recruiter profile API. We also invested our time in integrating the Front end to the backend.
