@@ -25,7 +25,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
   </tr>
   <tr>
     <td>1.</td>
-    <td>Authentication and Registration</td>
+    <td></td>
     <td><a href="">#7</a></td>
     <td>
         <ul>
