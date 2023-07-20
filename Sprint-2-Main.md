@@ -51,14 +51,22 @@ As a candidate or employer, I should be able to edit my profile page as many tim
 As an employer, I should be able to add jobs/openings for my company.
    </td>
 <td>
-<ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
 </td>
   </tr>
+
+  </tr>
+
+  <tr>
+    <td>4.</td>
+    <td>Browse jobs feature</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/63">#63</a></td>
+    <td>
+As a candidate, I should be able to browse jobs posted by various employers.
+   </td>
+<td>
+</td>
+  </tr>
+
 </table>
 
 
