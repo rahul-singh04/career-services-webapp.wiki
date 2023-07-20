@@ -126,6 +126,9 @@ Liuliu-09-17 / vaishu49
 </table>
 
 
+## Risk management
+
+
 ## Open Issues and Plan for Next Sprint
 
 In this sprint, we finished the first two core features of this system which are for employers and candidates. While implementing these, we encountered a few issues such as build a resume from user profile (similar to that of linkedin) but we were able to close them. We reverse engineered linkedin completely and implemented this feature using 3rd party libraries. 
