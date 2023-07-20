@@ -44,7 +44,7 @@ https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/91
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/90
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/89
 
-For the next sprint, we planned to work on the next two features: Track the post by employers, and track applications by candidates, and the admin will manage all user profiles, postings, and tracking. We will also try to improve the corresponding interface for different user identities such as student, employee, and admin. After each member completes the assigned tasks, we will integrate each branch and test each function. According to the feedback of our results, we will do refactoring and adjustments for our next sprint. 
+For the next sprint, we planned to work on the next two features: Track the applications by candidates, and the admin will manage all user profiles, postings, and tracking. We will also try to improve the corresponding interface for different user identities such as student, employee, and admin. After each member completes the assigned tasks, we will integrate each branch and test each function. According to the feedback of our results, we will do refactoring and adjustments for our next sprint. 
  
 
 
