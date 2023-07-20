@@ -21,6 +21,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
     <th>Core Feature (Epic)</th>
     <th>Issue ID</th>
     <th>User Stories Taken(Story Points)</th>
+    <th>Owner</th>
    
   </tr>
   <tr>
@@ -35,6 +36,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
             <li>Prepare an internal QA test report for reference among developers</li>
         </ul>
    </td>
+   <td></td>
   </tr>
 
   <tr>
