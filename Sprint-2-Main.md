@@ -36,7 +36,14 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
             <li>Prepare an internal QA test report for reference among developers</li>
         </ul>
    </td>
-   <td></td>
+   <td>
+<ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+</td>
   </tr>
 
   <tr>
@@ -51,6 +58,14 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
             </li>
         </ul>
    </td>
+<td>
+<ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+</td>
   </tr>
 
   <tr>
@@ -64,6 +79,14 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
             </li>
         </ul>
    </td>
+<td>
+<ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+</td>
   </tr>
 </table>
 
