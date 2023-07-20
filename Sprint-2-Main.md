@@ -92,6 +92,18 @@ As a candidate, I should be able to apply any job that has been listed.
   </tr>
 
 
+  <tr>
+    <td>7.</td>
+    <td>Show applicants</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/77">#77</a></td>
+    <td>
+As an employer, I should be able to see the candidates who have applied to my job posting.
+   </td>
+<td>
+</td>
+  </tr>
+
+
 
 </table>
 
