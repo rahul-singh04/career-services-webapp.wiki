@@ -42,6 +42,7 @@ Task No. | Task description | Owner
 14 | Final testing for sprint 2 | All
 
 </div></b>
+
 ## Open Issues and Plan for Next Sprint
 
 In this sprint, we finished the first two core features of this system which are for employers and candidates. While implementing these, we encountered a few issues but we were able to close them and some issues status is open such as student resume upload API and recruiter profile API. We also invested our time in integrating the Front end to the backend.
