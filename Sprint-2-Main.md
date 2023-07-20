@@ -130,7 +130,26 @@ Liuliu-09-17 / vaishu49
 </table>
 
 
-## Risk management
+## Risk management for project schedule
+
+<table>
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+   
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+   <td></td>
+  </tr>
+
+</table>
 
 
 ## Open Issues and Plan for Next Sprint
