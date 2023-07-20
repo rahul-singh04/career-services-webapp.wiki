@@ -1,4 +1,4 @@
-## User Stories Backlog
+## User Stories Backlog (for next sprint - Sprint 3)
 
 1. Employer adds job openings: 
 As an employer, I want to post my job openings in the public panel with detailed descriptions so that students or candidates can view their sides and apply if they are interested.
@@ -21,7 +21,7 @@ As a system admin, I want to verify each job offer that was added by employees s
 7. Admin manages job application track:
 As an admin, on my dashboard, I want to track the status and progress of job posts from both employers and candidates and monitor the whole employment activity.
 
-## Task Breakdown
+## Task Breakdown for current sprint (Sprint 2)
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6f552468-7fff-863d-72ad-7c37e9ac3181"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Task No. | Task description | Owner
