@@ -130,25 +130,33 @@ Liuliu-09-17 / vaishu49
 </table>
 
 
-## Risk management for project schedule
+## Risk management for user stories of current sprint
 
 <table>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-   
+    <th>User story</th>
+    <th>Impact</th>
+    <th>Probability</th>
+    <th>Counter measures</th>
   </tr>
   <tr>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
-   <td></td>
   </tr>
-
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 
 
