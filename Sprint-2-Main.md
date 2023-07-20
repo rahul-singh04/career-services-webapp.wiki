@@ -13,26 +13,60 @@ As a system admin, I want to verify each job offer that was added by employees s
 As an admin, on my dashboard, I want to track the status and progress of job posts from both employers and candidates and monitor the whole employment activity.
 
 ## Task Breakdown for current sprint (Sprint 2)
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6f552468-7fff-863d-72ad-7c37e9ac3181"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Task No. | Task description | Owner
--- | -- | --
-1 | Choose a scalable backend framework | All
-2 | Choose the network call mode, Rest API or GraphQL | All
-3 | Select the data storage method of user profile | All
-4 | Design reusable UI components | All
-5 | Design user profile sketch | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
-6 | Integration of user profile API | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
-7 | Decide build resume API | All
-8 | Reverse Engineering LinkedIn resume builder | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
-9 | Decide build job postings API | All
-10 | Test frontend and edge cases | Jatin Arora / Vignesh Pugazhendhi / Rahul Singh
-11 | Frontend and Backend Integration | Vignesh Pugazhendhi
-12 | Test resume builder and edge cases | Yang Liu / Vignesh Pugazhendhi
-13 | Correct usage of reactjs lib | Vignesh Pugazhendhi / Rahul Singh
-14 | Final testing for sprint 2 | All
+<h3> Sprint Board :<h3>
+<table>
+  <tr>
+    <th>S.No.</th>
+    <th>Core Feature (Epic)</th>
+    <th>Issue ID</th>
+    <th>User Stories Taken(Story Points)</th>
+   
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td>Authentication and Registration</td>
+    <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/7">#7</a></td>
+    <td>
+        <ul>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/14">Signup for Employer(3)</a> </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/15">Signup for Student(3)</a> </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/16">Login for Employee/Student/Admin(3)</a>                         
+            </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/17">Landing page for the website(1)</a> 
+            </li>
+        </ul>
+   </td>
+  </tr>
 
-</div></b>
+  <tr>
+    <td>2.</td>
+    <td>User Profile and custom dashboard</td>
+    <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/8">#8</a></td>
+    <td>
+        <ul>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/37">Dashboard template for Employer/Student/Admin(1)</a> </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/38">Add Job offers from the Employer dashboard(3)</a> </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/40">Apply for Job offers from the Student dashboard(3)</a>                         
+            </li>
+        </ul>
+   </td>
+  </tr>
+
+  <tr>
+    <td>4.</td>
+    <td>Resume creation and management</td>
+    <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/10">#10</a></td>
+    <td>
+        <ul>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/21">Upload or delete a resume(3)</a> </li>
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/18">Build a resume for candidate(3)</a>                         
+            </li>
+        </ul>
+   </td>
+  </tr>
+</table>
+
 
 ## Open Issues and Plan for Next Sprint
 
