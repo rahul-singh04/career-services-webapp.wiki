@@ -67,6 +67,19 @@ As a candidate, I should be able to browse jobs posted by various employers.
 </td>
   </tr>
 
+  <tr>
+    <td>5.</td>
+    <td>Profile avatar</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/66">#66</a></td>
+    <td>
+As a user (candidate/employer), I used be able to add a default user profile avatar.
+   </td>
+<td>
+</td>
+  </tr>
+
+
+
 </table>
 
 
