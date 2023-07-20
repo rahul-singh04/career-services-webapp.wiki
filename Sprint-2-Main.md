@@ -38,19 +38,8 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
     <td>2.</td>
     <td>Resume builder UI and API</td>
     <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/55">#55</a></td>
-    <td>
-        <ul>
-            <li>Use the reverse engineered technique of linkedin to code non-blocking resume builder writer API</li>
-            <li>Code resuable UI component for resume builder under candidate profile page</li>
-            <li>Prepare and internal QA test report for reference among developers</li>
-        </ul>
-   </td>
+    <td>Resume builder feature</td>
 <td>
-<ul>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
 </td>
   </tr>
 
