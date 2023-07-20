@@ -146,16 +146,16 @@ Liuliu-09-17 / vaishu49
     <td>Bull queue approach can be used where by a new microprocess can be spawned to carry out the write operation</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Browse jobs feature</td>
+    <td>If an employer spams the application by adding 10000s of jobs, then it will affect the overall UX</td>
+    <td>Again this is an academic project. We assume, an employer adds jobs upto a few hundreds</td>
+    <td>Infinite scrolling feature, similar to instagram story feed, can be implemented.</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Show applicants</td>
+    <td>It will be nearly impossible to view 1000s of applicants for a single job with the current UI</td>
+    <td>Assuming this is for academic purposes, probability of this is also very low.</td>
+    <td>Pagination can be implemented, with applicant listing based on timestamps at which they applied for this particular job.</td>
   </tr>
 </table>
 
