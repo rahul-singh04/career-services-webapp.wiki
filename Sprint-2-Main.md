@@ -134,7 +134,7 @@ Liuliu-09-17 / vaishu49
 
 <table>
   <tr>
-    <th>User story point(Epic)</th>
+    <th>User story point (Epic)</th>
     <th>Impact</th>
     <th>Probability</th>
     <th>Counter measures</th>
