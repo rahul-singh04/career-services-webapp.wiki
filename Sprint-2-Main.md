@@ -80,6 +80,19 @@ As a user (candidate/employer), I used be able to add a default user profile ava
 
 
 
+  <tr>
+    <td>6.</td>
+    <td>Apply job</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/72">#72</a></td>
+    <td>
+As a candidate, I should be able to apply any job that has been listed.
+   </td>
+<td>
+</td>
+  </tr>
+
+
+
 </table>
 
 
