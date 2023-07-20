@@ -25,16 +25,14 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
   </tr>
   <tr>
     <td>1.</td>
-    <td></td>
-    <td><a href=""></a></td>
+    <td>Candidate and employer profile APIs</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/51"></a></td>
     <td>
         <ul>
-            <li> <a href=""></a> </li>
-            <li> <a href=""></a> </li>
-            <li> <a href=""></a>                         
-            </li>
-            <li> <a href=""></a> 
-            </li>
+            <li> <a href="">Code REST API to get/create/update user profile. By user, we mean both employer and candidate profile</a> </li>
+            <li> <a href="">Code resuable React.js UI Components for user profile (both employer and candidate)</a> </li>
+            <li> <a href="">Integrate user profile APIs, both employer and candidate, with frontned</a></li>
+            <li> <a href=""></a>Prepare an internal QA test report for reference among developers</li>
         </ul>
    </td>
   </tr>
