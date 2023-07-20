@@ -38,7 +38,7 @@ As a candidate or employer, I should be able to edit my profile page as many tim
     <td>2.</td>
     <td>Resume builder UI and API</td>
     <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/55">#55</a></td>
-    <td>Resume builder feature</td>
+    <td>As a candidate, I should be able to build my own resume based on the information I provided in profile page.</td>
 <td>
 </td>
   </tr>
