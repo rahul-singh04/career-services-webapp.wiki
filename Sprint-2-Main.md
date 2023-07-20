@@ -103,6 +103,17 @@ As an employer, I should be able to see the candidates who have applied to my jo
 </td>
   </tr>
 
+  <tr>
+    <td>8.</td>
+    <td>Edit and delete jobs</td>
+    <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/79">#79</a></td>
+    <td>
+As an employer, I can edit and delete my job postings any time, irrespective of whether there are some candidates who have already applied for my posting
+   </td>
+<td>
+</td>
+  </tr>
+
 
 
 </table>
