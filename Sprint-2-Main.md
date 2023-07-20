@@ -1,24 +1,15 @@
 ## User Stories Backlog (for next sprint - Sprint 3)
 
-1. Employer adds job openings: 
-As an employer, I want to post my job openings in the public panel with detailed descriptions so that students or candidates can view their sides and apply if they are interested.
-
-2. Employer checks student's profile:
-As an employer, I want to see the students or the job-seekers profiles so that I can find the person I need by myself.
-
-3. Employer tracks the job posting  
-As an employer, on my dashboard, I should have an applet to keep an eye on the status of my job posting to see if it has been applied and who has applied for this job.
-
-4. Candidate track application:
+1. Candidate track application:
 As a candidate, on my dashboard, I would like to have an applet to keep an eye on all the applications that I have already applied so that I could gain an understanding of where the progress is going.
 
-5. Admin manages user profile:
+2. Admin manages user profile:
 As an administrator, I should be able to manage user profiles and allow users to see and modify their account settings and personal information in their user profiles.
 
-6. Admin verifies job posts:
+3. Admin verifies job posts:
 As a system admin, I want to verify each job offer that was added by employees so that students can see the newest job posts and choose to apply with their interests.
 
-7. Admin manages job application track:
+4. Admin manages job application track:
 As an admin, on my dashboard, I want to track the status and progress of job posts from both employers and candidates and monitor the whole employment activity.
 
 ## Task Breakdown for current sprint (Sprint 2)
