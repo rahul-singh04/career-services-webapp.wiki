@@ -31,7 +31,7 @@ As an admin, on my dashboard, I want to track the status and progress of job pos
     <td>
 As a candidate or employer, I should be able to edit my profile page as many times as I wish to.
    </td>
-   <td></td>
+   <td> jatin51997 / theOGCodeWitcher / VigneshP1505</td>
   </tr>
 
   <tr>
@@ -40,6 +40,7 @@ As a candidate or employer, I should be able to edit my profile page as many tim
     <td><a href="https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/55">#55</a></td>
     <td>As a candidate, I should be able to build my own resume based on the information I provided in profile page.</td>
 <td>
+VigneshP1505
 </td>
   </tr>
 
@@ -51,6 +52,7 @@ As a candidate or employer, I should be able to edit my profile page as many tim
 As an employer, I should be able to add jobs/openings for my company.
    </td>
 <td>
+theOGCodeWitcher / nithincode-s /
 </td>
   </tr>
 
@@ -64,6 +66,7 @@ As an employer, I should be able to add jobs/openings for my company.
 As a candidate, I should be able to browse jobs posted by various employers.
    </td>
 <td>
+vaishu49 / theOGCodeWitcher
 </td>
   </tr>
 
@@ -75,6 +78,7 @@ As a candidate, I should be able to browse jobs posted by various employers.
 As a user (candidate/employer), I used be able to add a default user profile avatar.
    </td>
 <td>
+vaishu49 / VigneshP1505 
 </td>
   </tr>
 
@@ -88,6 +92,7 @@ As a user (candidate/employer), I used be able to add a default user profile ava
 As a candidate, I should be able to apply any job that has been listed.
    </td>
 <td>
+theOGCodeWitcher / Liuliu-09-17
 </td>
   </tr>
 
@@ -111,6 +116,7 @@ As an employer, I should be able to see the candidates who have applied to my jo
 As an employer, I can edit and delete my job postings any time, irrespective of whether there are some candidates who have already applied for my posting
    </td>
 <td>
+Liuliu-09-17 / vaishu49
 </td>
   </tr>
 
