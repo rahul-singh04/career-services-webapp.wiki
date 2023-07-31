@@ -21,5 +21,7 @@ As an employer, I want to have the ability to select candidates based on importa
 Sprint board:
 
 <h3> Sprint Board :<h3>
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/763d114f-4e6c-4a5c-8a14-6116065b8658)
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/5305fe00-554a-412d-a120-334e0e58b264)
+
 
