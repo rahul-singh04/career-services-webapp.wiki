@@ -26,22 +26,23 @@ As an employer, I want to have the ability to select candidates based on importa
 
 A well-organized testing strategy is vital to guarantee the dependability, functionality, and security of any software.Software testing is a crucial phase in the software development life cycle, aimed at identifying defects, bugs, or errors in the software so that they can be rectified before the product is released to the end-users or customers
 
-Unit Testing:
+### Unit Testing:
 
 Unit testing is a fundamental testing technique in software engineering, where individual units or components of a software application are tested in isolation. A "unit" typically refers to the smallest testable part of the software, such as a function, method, procedure, or class. The objective of unit testing is to validate that each unit of code works as intended and to identify any defects or errors at an early stage of the development process.
 
 In our application, we follow a test driven approach or TDD."Red-green" is a concept that comes from test-driven development (TDD), a software development approach where developers write unit tests before writing the actual code. The term "red-green" refers to the two stages of the TDD cycle. Let's go through each stage:
 
-Red:
+### Red:
 
 In the "red" stage, you write a failing unit test. The test represents the desired behavior or functionality that you want to implement in your code.
 Since you haven't written the code yet, the test should fail because the functionality it describes doesn't exist.
-Green:
+
+### Green:
 
 In the "green" stage, you write the minimum amount of code needed to make the failing unit test pass. The goal is to make the test pass and nothing more.
 Once the test passes, you have the minimum implementation of the desired functionality.
 
-Unit testing our backend using **jest ** for **nodejs**
+Unit testing our backend using **jest** for **nodejs**
 
 
 1. We started with three test suites: 
