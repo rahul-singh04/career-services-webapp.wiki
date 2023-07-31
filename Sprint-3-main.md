@@ -33,3 +33,11 @@ https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/124
 
 
 For the next sprint, we planned to work on the additional two features : Insight Panel for admin to view top 3 skills in demand and top 3 locations based on registered users and different types of users registered with their counts . The second feature  will be to add search functionality for both employers and candidates. We will continue our unit testing and will work on the User Acceptance Test. 
+
+
+# **Risk management**
+
+***
+
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/7e03449e-681b-4787-ae34-44379f74fdac)
