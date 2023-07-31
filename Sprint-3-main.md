@@ -42,10 +42,10 @@ Since you haven't written the code yet, the test should fail because the functio
 In the "green" stage, you write the minimum amount of code needed to make the failing unit test pass. The goal is to make the test pass and nothing more.
 Once the test passes, you have the minimum implementation of the desired functionality.
 
-Unit testing our backend using **jest** for **nodejs**
+We chose **jest** library for **nodejs**
 
 
-1. We started with three test suites: 
+We started with three test suites for this sprint: 
 
 *   Browse candidates functionality for employer
 *   Job listings for candidates
@@ -55,8 +55,19 @@ The above three test suites contains both positive and negative test scenarios. 
 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/12afb782-3399-4633-8b08-4a4fde95e5df)
 
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/800c9495-916d-4bbc-a8ee-b879f0effedc)
 
 
+We chose **jest and enzyme** library for **nodejs**
+
+We started with 2 test suites for this sprint:
+
+* switch login and signup mode on click of a button
+* Add job by employer
+
+The test coverage for these suites is around 75% which is pretty good for a small-scale project
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
 
 
 Integration Testing:
