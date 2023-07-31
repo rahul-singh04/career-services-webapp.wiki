@@ -1,5 +1,6 @@
 **# # Meeting 8**
 
 ***
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/d5c29b37-f121-4a93-b475-9f91b3a1f04e)
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/2238bc97-850f-4b7c-9b24-46ef1b0f2f01)
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/9b840bdc-0a48-4b97-979d-9e15fd801cb0)
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/4c7214a3-dc08-48cc-b8f5-08922a18ccc5)
+
