@@ -22,6 +22,6 @@ Sprint board:
 
 <h3> Sprint Board :<h3>
 
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/5305fe00-554a-412d-a120-334e0e58b264)
+
 
 
