@@ -18,7 +18,6 @@ As an employer, I want to have the ability to select candidates based on importa
 # **Task breakdown for current sprint - (sprint 3)**
 
 ***
-Sprint board:
 
 <h3> Sprint Board :<h3>
 
