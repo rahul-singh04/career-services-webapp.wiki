@@ -1,0 +1,6 @@
+![Screenshot from 2023-07-31 18-43-04](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/5f29f774-a30f-4b5a-9cd0-2efa83297f3b)
+![Screenshot from 2023-07-31 18-43-06](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/35dd261d-64aa-49c2-a3dc-11a471f9eaf2)
+![Screenshot from 2023-07-31 18-43-18](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/600ced04-013d-48bb-9442-55e19612f3e7)
+![Screenshot from 2023-07-31 18-43-20](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/c7890ebc-3d87-41a6-9c57-df6a3779e93c)
+![Screenshot from 2023-07-31 18-43-31](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/2614becf-a760-4d39-9c24-545306d488a9)
+![Screenshot from 2023-07-31 18-43-33](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ebd867d5-c005-49d2-9e71-d8c08c7ceec7)
