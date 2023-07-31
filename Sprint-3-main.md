@@ -35,7 +35,6 @@ For the next sprint, we planned to work on the additional two features : Insight
 
 # **Risk management**
 
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/281ed1a5-98d5-485d-9df7-cdcc0c727e61)
 
-
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/75cb8382-bee7-4901-91a4-de0dfab72d94)
 
