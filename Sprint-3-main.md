@@ -22,7 +22,7 @@ As an employer, I want to have the ability to select candidates based on importa
 <h3> Sprint Board :<h3>
 
 
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/491653cc-010e-4174-958f-4bd0dbf36688)
+   ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/491653cc-010e-4174-958f-4bd0dbf36688)
 
 # **Open issues and plan for next sprint**
 In this sprint, we finished the remaining two core features of the system which are for candidates and admin.While implementing these, we encountered a few issues such as admin managing job application track to monitor the whole employment activity but we were able to close them. 
@@ -40,4 +40,5 @@ For the next sprint, we planned to work on the additional two features : Insight
 ***
 
 
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/7e03449e-681b-4787-ae34-44379f74fdac)
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/75cb8382-bee7-4901-91a4-de0dfab72d94)
+
