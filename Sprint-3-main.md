@@ -47,9 +47,9 @@ Unit testing our backend using **jest** for **nodejs**
 
 1. We started with three test suites: 
 
-  ** Browse candidates functionality for employer**
-  **Job listings for candidates**
-  **  Get profile for both employer and candidates**
+*   Browse candidates functionality for employer
+*   Job listings for candidates
+*   Get profile for both employer and candidates
 
 The above three test suites contains both positive and negative test scenarios. The test code coverage for the test suites were found to 80% which is pretty good for a small scale application. The screenshots for the same is shown below:
 
