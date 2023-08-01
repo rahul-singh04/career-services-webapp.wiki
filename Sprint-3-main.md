@@ -142,9 +142,6 @@ For this sprint, the QA team proxy tested some of the features as client:
             <td>User is logged in<br>profile page is displayed</td>
             <td>Pass</td>
         </tr>
-<h5>Report</h5>
-
-<table border="1">
     <tr>
         <th>Test Case ID</th>
         <th>Test Scenario</th>
