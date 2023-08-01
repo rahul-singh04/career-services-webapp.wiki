@@ -3,10 +3,10 @@
 **BELOW USER STORIES ARE FOR 2 ADDITIONAL FEATURES**
 
 
-1. Admin- display top 3 skills
+1. Admin- Display top 3 skills
 As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
 
-2. Admin- display top 3 locations
+2. Admin- Display top 3 locations
 As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
 
 3. Search Functionality for Candidate 
@@ -65,6 +65,11 @@ We started with 2 test suites for this sprint:
 * switch login and signup mode on click of a button
 * Add job by employer
 
+
+The test coverage for these suites is around 75% which is pretty good for a small-scale project
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
+
 Unit test codes for FE: 
 
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/front-end/src/__tests__
@@ -73,11 +78,6 @@ Unit test codes for BE:
 
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/back-end/careerServices/app/__tests__
 
-
-
-The test coverage for these suites is around 75% which is pretty good for a small-scale project
-
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
 
 
 ### Integration Testing:
