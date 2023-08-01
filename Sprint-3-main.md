@@ -116,7 +116,8 @@ For this sprint, the QA team proxy tested some of the features as client:
 
 <h5>Report</h5>
 
- <table border="1">
+
+<table border="1">
         <tr>
             <th>Test Case ID</th>
             <th>Test Scenario</th>
@@ -125,7 +126,7 @@ For this sprint, the QA team proxy tested some of the features as client:
             <th>Actual Result</th>
             <th>Pass/Fail</th>
         </tr>
-        <tr>
+      <tr>
             <td>UAT 001</td>
             <td>Signup as employer</td>
             <td>1. Enter valid credentials and role<br>2. Click on "Signup" button</td>
@@ -149,7 +150,22 @@ For this sprint, the QA team proxy tested some of the features as client:
             <td>All recent jobs are displayed</td>
             <td>Pass</td>
         </tr>
-        
+        <tr>
+            <td>TC004</td>
+            <td>Add to Cart</td>
+            <td>1. Select item<br>2. Click on "Add to Cart"</td>
+            <td>Item added to cart</td>
+            <td>Item added to cart</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>TC005</td>
+            <td>Checkout</td>
+            <td>1. Click on "Checkout"</td>
+            <td>Order confirmation page is displayed</td>
+            <td>Order confirmation page is displayed</td>
+            <td>Pass</td>
+        </tr>
     </table>
 
 
