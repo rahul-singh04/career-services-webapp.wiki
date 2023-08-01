@@ -114,6 +114,59 @@ For this sprint, the QA team proxy tested some of the features as client:
 * Browse the list of candidates who applied to a particular job as an employer
 * Analytical insights of admin
 
+<h1>Report</h1>
+
+ <table border="1">
+        <tr>
+            <th>Test Case ID</th>
+            <th>Test Scenario</th>
+            <th>Test Steps</th>
+            <th>Expected Result</th>
+            <th>Actual Result</th>
+            <th>Pass/Fail</th>
+        </tr>
+        <tr>
+            <td>TC001</td>
+            <td>Login</td>
+            <td>1. Enter valid credentials<br>2. Click on "Login" button</td>
+            <td>User is logged in<br>Dashboard page is displayed</td>
+            <td>User is logged in<br>Dashboard page is displayed</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>TC002</td>
+            <td>Registration</td>
+            <td>1. Fill in required fields<br>2. Click on "Register"</td>
+            <td>Registration successful<br>User is redirected to login</td>
+            <td>Registration successful<br>User is redirected to login</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>TC003</td>
+            <td>Search</td>
+            <td>1. Enter search keyword<br>2. Click on "Search"</td>
+            <td>Search results displayed with relevant items</td>
+            <td>Search results displayed with relevant items</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>TC004</td>
+            <td>Add to Cart</td>
+            <td>1. Select item<br>2. Click on "Add to Cart"</td>
+            <td>Item added to cart</td>
+            <td>Item added to cart</td>
+            <td>Pass</td>
+        </tr>
+        <tr>
+            <td>TC005</td>
+            <td>Checkout</td>
+            <td>1. Click on "Checkout"</td>
+            <td>Order confirmation page is displayed</td>
+            <td>Order confirmation page is displayed</td>
+            <td>Pass</td>
+        </tr>
+    </table>
+
 
 # CI/CD
 
