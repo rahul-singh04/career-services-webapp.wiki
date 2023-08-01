@@ -111,21 +111,21 @@ We chose netlify as PaaS and AWS EC2 as IaaS for CI/CD. For the above unit test 
 
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/.github/workflows 
 
-"GitHub Workflow" typically refers to a CI/CD (Continuous Integration/Continuous Deployment) workflow that automates various tasks and processes related to code integration, testing, and deployment. GitHub Actions is a powerful feature of GitHub that enables developers to define and run custom workflows directly in their repositories.
+**"GitHub Workflow"** typically refers to a CI/CD (Continuous Integration/Continuous Deployment) workflow that automates various tasks and processes related to code integration, testing, and deployment. GitHub Actions is a powerful feature of GitHub that enables developers to define and run custom workflows directly in their repositories.
 
 A GitHub Workflow typically consists of the following components:
 
-Trigger: A workflow is triggered by specific events, such as pushes to the repository, pull requests, issue comments, or scheduled intervals.
+**Trigger**: A workflow is triggered by specific events, such as pushes to the repository, pull requests, issue comments, or scheduled intervals.
 
-Jobs: A workflow can have one or more jobs, each representing a set of tasks that need to be performed. Jobs run in parallel by default, and you can also define dependencies between jobs.
+**Jobs**: A workflow can have one or more jobs, each representing a set of tasks that need to be performed. Jobs run in parallel by default, and you can also define dependencies between jobs.
 
-Steps: Each job consists of one or more steps. A step is a single task, such as running a script, executing a test suite, or deploying the code.
+**Steps**: Each job consists of one or more steps. A step is a single task, such as running a script, executing a test suite, or deploying the code.
 
-Actions: Actions are reusable units of code that perform specific tasks. They are defined in separate repositories and can be used in workflows across different projects. GitHub provides a marketplace for actions, and you can also create your own custom actions.
+**Actions**: Actions are reusable units of code that perform specific tasks. They are defined in separate repositories and can be used in workflows across different projects. GitHub provides a marketplace for actions, and you can also create your own custom actions.
 
-Environments: GitHub workflows can be configured to run in specific environments, allowing you to differentiate between different stages, such as development, staging, and production.
+**Environments**: GitHub workflows can be configured to run in specific environments, allowing you to differentiate between different stages, such as development, staging, and production.
 
-Artifacts: Workflows can produce artifacts, which are files generated during the workflow's execution. These artifacts can be saved and used in subsequent steps or jobs.
+**Artifacts**: Workflows can produce artifacts, which are files generated during the workflow's execution. These artifacts can be saved and used in subsequent steps or jobs.
 
 Any PR raised to the master branch will subsequently trigger the workflow script to run the test cases on three different environments of node.js (14.x,15.x,16.x). On merging, automatic deployment jobs will be run which will subsequently deploy FE to netlify and BE to EC2 (EC2 setup is yet to be done).
 
