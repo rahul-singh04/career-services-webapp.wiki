@@ -65,6 +65,14 @@ We started with 2 test suites for this sprint:
 * switch login and signup mode on click of a button
 * Add job by employer
 
+Unit test codes for FE:
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/front-end/src/__tests__
+
+Unit test codes for BE:
+https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/back-end/careerServices/app/__tests__
+
+
+
 The test coverage for these suites is around 75% which is pretty good for a small-scale project
 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
