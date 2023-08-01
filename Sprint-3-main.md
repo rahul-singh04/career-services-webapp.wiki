@@ -4,16 +4,16 @@
 
 
 1. Admin- Display top 3 skills
-As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
+# As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
 
 2. Admin- Display top 3 locations
-As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
+#As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
 
 3. Search Functionality for Candidate 
-As a student, I want to search for job postings based on various factors such as job title, location and specific skills, so that I can efficiently find job openings that match my qualifications and preference.
+#As a student, I want to search for job postings based on various factors such as job title, location and specific skills, so that I can efficiently find job openings that match my qualifications and preference.
 
 4. Search functionality for Employer
-As an employer, I want to have the ability to select candidates based on important factors like years of experience and education level.This will help me to find suitable candidates more quickly and effectively.  
+#As an employer, I want to have the ability to select candidates based on important factors like years of experience and education level.This will help me to find suitable candidates more quickly and effectively.  
 
 # **Task breakdown for current sprint - (sprint 3)**
 
@@ -24,7 +24,7 @@ As an employer, I want to have the ability to select candidates based on importa
 
 # **Unit and integration testing**
 
-A well-organized testing strategy is vital to guarantee the dependability, functionality, and security of any software.Software testing is a crucial phase in the software development life cycle, aimed at identifying defects, bugs, or errors in the software so that they can be rectified before the product is released to the end-users or customers
+A well-organized testing strategy is vital to guarantee the dependability, functionality, and security of any software. Software testing is a crucial phase in the software development life cycle, aimed at identifying defects, bugs, or errors in the software so that they can be rectified before the product is released to the end-users or customers.
 
 ### Unit Testing:
 
@@ -66,7 +66,7 @@ We started with 2 test suites for this sprint:
 * Add job by employer
 
 
-The test coverage for these suites is around 75% which is pretty good for a small-scale project
+The test coverage for these suites is around 75% which is pretty good for a small-scale project.
 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
 
