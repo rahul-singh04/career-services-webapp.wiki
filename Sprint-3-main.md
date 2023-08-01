@@ -3,10 +3,10 @@
 
 
 
-1. Admin display top 3 skills
+1. Admin- display top 3 skills
 As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
 
-2. Admin display top 3 locations
+2. Admin- display top 3 locations
 As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
 
 3. Search Functionality for Candidate 
@@ -70,35 +70,15 @@ The test coverage for these suites is around 75% which is pretty good for a smal
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
 
 
-### Integration Testing:
+Integration Testing:
+Objective: Validate the interactions between different modules and ensure they work together as expected.
 
-Integration testing is a software testing technique that focuses on verifying the interactions and integration points between different modules or components of a software application. The objective of integration testing is to ensure that these integrated parts work together as expected and function as a unified system.
+Test the integration between user registration and login functionalities. Test integration between profile management and job posting functionalities. Test integration of the user interface with the back-end functionalities.
 
-For this sprint we started with 2 test suites:
+Acceptance Testing:
+Objective: Ensure that the application meets the specified requirements and user expectations.
 
-* List all candidates for employer account
-* List all jobs for user account
-
-The test coverage for this is found to be 85%. The following screenshot shows the both unit test and integration test cases report:
-
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/14795d02-c421-47f0-bfda-0c46fe75b388)
-
-
-### UAT:
-UAT stands for User Acceptance Testing. It is the final phase of testing in the software development life cycle before a software product is released to the end-users or customers. UAT is carried out to ensure that the software meets the business requirements and is acceptable for use from the end-users' perspective.
-
-The main objective of UAT is to involve the intended users (or representatives of users) in testing the software in a real-world scenario. It allows users to validate the functionality, usability, and overall satisfaction with the system before it goes live. UAT helps identify any issues, discrepancies, or deviations from the original requirements that may have been missed during the previous testing phases.
-
-
-For this sprint we asked our QA team members to proxy test as a client and test the following features:
-
-1. Signup as user and employer
-2. Login as user and employer
-3. Update user profile/employer profile
-4. Build resume from profile/ upload resume
-5. Apply to a job
-6. See the list of applied candidates as an employer
-7. Get analytical insights of the jobs 
+Test the user registration process for both candidates and employers. Verify that registered users can log in and access their respective dashboards. Test the job posting and application process to ensure proper workflow. Test profile management features for candidates and employers.
 
 
 
