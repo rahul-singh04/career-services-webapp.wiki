@@ -139,7 +139,14 @@ A GitHub Workflow typically consists of the following components:
 
 Any PR raised to the master branch will subsequently trigger the workflow script to run the test cases on three different environments of node.js (14.x,15.x,16.x). On merging, automatic deployment jobs will be run which will subsequently deploy FE to netlify and BE to EC2 (EC2 setup is yet to be done).
 
+### Workflow architecture for FE
+
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/fa62fac1-f686-4cb5-a5e5-994f4e6c4209)
+
+### Workflow architecture for BE
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/eb48b061-24f5-400f-a006-2e9e3d023aa9)
+
 
 
 
