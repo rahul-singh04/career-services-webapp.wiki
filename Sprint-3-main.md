@@ -244,12 +244,12 @@ A GitHub Workflow typically consists of the following components:
 
 Any PR raised to the master branch will subsequently trigger the workflow script to run the test cases on three different environments of node.js (14.x,15.x,16.x). On merging, automatic deployment jobs will be run which will subsequently deploy FE to netlify and BE to EC2 (EC2 setup is yet to be done).
 
-### Workflow architecture for FE
+### Workflow Architecture for FE
 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/a3148bb0-6eb6-4dc8-abf7-b9d349986584)
 
 
-### Workflow architecture for BE
+### Workflow Architecture for BE
 
 
 
@@ -258,7 +258,7 @@ Any PR raised to the master branch will subsequently trigger the workflow script
 
 
 
-# **Risk management**
+# **Risk Management**
 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/281ed1a5-98d5-485d-9df7-cdcc0c727e61)
 
@@ -270,4 +270,4 @@ https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/125
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/issues/124
 
 
-For the next sprint, we planned to work on the additional two features : Insight Panel for admin to view top 3 skills in demand and top 3 locations based on registered users and different types of users registered with their counts . The second feature  will be to add search functionality for both employers and candidates. We will continue our unit testing and will work on the User Acceptance Test. 
+For the next sprint, we planned to work on the additional two features : Insight Panel for admin to view top 3 skills in demand and top 3 locations based on registered users. The second feature  will be to add search functionality for both employers and candidates. We will continue our unit testing and will work on the User Acceptance Test. 
