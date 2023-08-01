@@ -65,10 +65,12 @@ We started with 2 test suites for this sprint:
 * switch login and signup mode on click of a button
 * Add job by employer
 
-Unit test codes for FE:
+Unit test codes for FE: 
+
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/front-end/src/__tests__
 
 Unit test codes for BE:
+
 https://github.com/theOGCodeWitcher/error404Soen6011summer2023/tree/master/back-end/careerServices/app/__tests__
 
 
