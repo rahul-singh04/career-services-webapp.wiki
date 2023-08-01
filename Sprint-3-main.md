@@ -1,6 +1,6 @@
 # **User stories backlog (for next sprint - sprint 4)**
 
-
+BELOW USER STORIES ARE FOR 2 ADDITIONAL FEATURES
 
 
 1. Admin- display top 3 skills
