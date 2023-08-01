@@ -198,7 +198,8 @@ Any PR raised to the master branch will subsequently trigger the workflow script
 
 ### Workflow architecture for FE
 
-![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/fa62fac1-f686-4cb5-a5e5-994f4e6c4209)
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/a3148bb0-6eb6-4dc8-abf7-b9d349986584)
+
 
 ### Workflow architecture for BE
 
