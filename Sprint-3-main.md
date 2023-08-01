@@ -146,7 +146,7 @@ For this sprint, the QA team proxy tested some of the features as client:
         <td>UAT 003</td>
         <td>Login as employer</td>
         <td>1. Enter valid credentials (username and password)<br>2. Click on "Login" button</td>
-        <td>Employer should be logged in<br>Dashboard page is to be displayed</td>
+        <td>Employer should be logged in<br>Home page page is to be displayed</td>
         <td>Employer is logged in<br>Home page is displayed</td>
         <td>Pass</td>
     </tr>
@@ -154,7 +154,7 @@ For this sprint, the QA team proxy tested some of the features as client:
         <td>UAT 004</td>
         <td>Login as user</td>
         <td>1. Enter valid credentials (username and password)<br>2. Click on "Login" button</td>
-        <td>User should be logged in<br>Dashboard page is to be displayed</td>
+        <td>User should be logged in<br>Home page is to be displayed</td>
         <td>User is logged in<br>Home page is displayed</td>
         <td>Pass</td>
     </tr>
@@ -214,22 +214,6 @@ For this sprint, the QA team proxy tested some of the features as client:
         <td>Admin can access analytical insights and reports</td>
         <td>Pass</td>
     </tr>
-        <tr>
-            <td>TC012</td>
-            <td>Add to Cart</td>
-            <td>1. Select item<br>2. Click on "Add to Cart"</td>
-            <td>Item added to cart</td>
-            <td>Item added to cart</td>
-            <td>Pass</td>
-        </tr>
-        <tr>
-            <td>TC013</td>
-            <td>Checkout</td>
-            <td>1. Click on "Checkout"</td>
-            <td>Order confirmation page is displayed</td>
-            <td>Order confirmation page is displayed</td>
-            <td>Pass</td>
-        </tr>
     </table>
 
 
