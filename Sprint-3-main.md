@@ -4,16 +4,16 @@
 
 
 1. Admin- Display top 3 skills
-# As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
+ <br>As an administrator, I want to find the top 3 skills in demand in the pool of applicants depending on how many candidates have included  them in their profiles. 
 
 2. Admin- Display top 3 locations
-#As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
+As an administrator, I would like dashboard’s displays information on the geographic distribution of applicants, highlighting the top 3 regions with the most number of candidates registered. 
 
 3. Search Functionality for Candidate 
-#As a student, I want to search for job postings based on various factors such as job title, location and specific skills, so that I can efficiently find job openings that match my qualifications and preference.
+As a student, I want to search for job postings based on various factors such as job title, location and specific skills, so that I can efficiently find job openings that match my qualifications and preference.
 
 4. Search functionality for Employer
-#As an employer, I want to have the ability to select candidates based on important factors like years of experience and education level.This will help me to find suitable candidates more quickly and effectively.  
+As an employer, I want to have the ability to select candidates based on important factors like years of experience and education level.This will help me to find suitable candidates more quickly and effectively.  
 
 # **Task breakdown for current sprint - (sprint 3)**
 
