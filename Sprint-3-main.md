@@ -70,10 +70,22 @@ The test coverage for these suites is around 75% which is pretty good for a smal
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/ca12a71d-2bb9-4f0b-af52-3740e407b3e1)
 
 
-Integration Testing:
-Objective: Validate the interactions between different modules and ensure they work together as expected.
+### Integration Testing:
 
-Test the integration between user registration and login functionalities. Test integration between profile management and job posting functionalities. Test integration of the user interface with the back-end functionalities.
+Integration testing is a software testing technique that focuses on verifying the interactions and integration points between different modules or components of a software application. The objective of integration testing is to ensure that these integrated parts work together as expected and function as a unified system.
+
+For this sprint we started with 2 test suites:
+
+* Browse potential candidates as an employer
+* Browse potential jobs as a user
+
+We used **supertest** library for mocking API request calls. The test coverage for this is found to be 85%.
+
+The following screenshot contains both unit and integration test suites ( both negative and positive scenarios ):
+
+![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/9e15e808-54b0-4ecc-a3d1-2e3929b398b9)
+
+The console clearly shows both positive and negative test case scenarios.
 
 Acceptance Testing:
 Objective: Ensure that the application meets the specified requirements and user expectations.
