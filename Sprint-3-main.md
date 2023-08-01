@@ -87,10 +87,22 @@ The following screenshot contains both unit and integration test suites ( both n
 
 The console clearly shows both positive and negative test case scenarios.
 
-Acceptance Testing:
-Objective: Ensure that the application meets the specified requirements and user expectations.
+### UAT:
 
-Test the user registration process for both candidates and employers. Verify that registered users can log in and access their respective dashboards. Test the job posting and application process to ensure proper workflow. Test profile management features for candidates and employers.
+UAT stands for User Acceptance Testing. It is the final phase of testing in the software development life cycle before a software product is released to the end-users or customers. UAT is carried out to ensure that the software meets the business requirements and is acceptable for use from the end-users' perspective.
+
+The main objective of UAT is to involve the intended users (or representatives of users) in testing the software in a real-world scenario. It allows users to validate the functionality, usability, and overall satisfaction with the system before it goes live. UAT helps identify any issues, discrepancies, or deviations from the original requirements that may have been missed during the previous testing phases.
+
+For this sprint, the QA team proxy tested some of the features as client:
+
+Signup as user/employer
+Login as user/employer
+Edit profile as user/employer
+Build resume as user
+Upload resume as user
+Apply to jobs as a user
+Browse the list of candidates who applied to a particular job as an employer
+Analytical insights of admin
 
 
 
