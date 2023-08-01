@@ -58,7 +58,7 @@ The above three test suites contains both positive and negative test scenarios. 
 ![image](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/59405012/800c9495-916d-4bbc-a8ee-b879f0effedc)
 
 
-We chose **jest and enzyme** library for **nodejs**
+We chose **jest and enzyme** library for **Reactjs**
 
 We started with 2 test suites for this sprint:
 
