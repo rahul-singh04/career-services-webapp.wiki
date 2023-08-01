@@ -95,14 +95,14 @@ The main objective of UAT is to involve the intended users (or representatives o
 
 For this sprint, the QA team proxy tested some of the features as client:
 
-Signup as user/employer
-Login as user/employer
-Edit profile as user/employer
-Build resume as user
-Upload resume as user
-Apply to jobs as a user
-Browse the list of candidates who applied to a particular job as an employer
-Analytical insights of admin
+* Signup as user/employer
+* Login as user/employer
+* Edit profile as user/employer
+* Build resume as user
+* Upload resume as user
+* Apply to jobs as a user
+* Browse the list of candidates who applied to a particular job as an employer
+* Analytical insights of admin
 
 
 # CI/CD
