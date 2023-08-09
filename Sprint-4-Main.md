@@ -1,5 +1,6 @@
 # **Additional features with risk and priority and story points  - (sprint 4)**
 
+<table border="1">
 <tr>
             <th>S.No</th>
             <th>User Story</th>
