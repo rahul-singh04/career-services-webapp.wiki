@@ -38,7 +38,7 @@
         <td>High</td>
          <td>7</td>
         <td>Add filter combination in candidate's dashboard <br>8.Backened receives the search requirement and return the results<br>9.Display the results in Candidate's dashboard</td>
-        <td>1. Nithin <br>2.Jatin/Vignesh <br3> Rahul/Vaishali</td>
+        <td>1. Nithin <br>2.Jatin/Vignesh </br> Rahul/Vaishali</td>
     </tr>
     <tr>
 
