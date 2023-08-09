@@ -49,4 +49,6 @@
          <td>10</td>
         <td>Add filter combination in Employer's dashboard <br>11.Backened receives the search requirement and return the results<br>12.Display the results on Employer's dashboard</td>
         <td>1.Yang <br>2.Jatin <br3>Yang</td>
+</tr>
+</table>
        
