@@ -1,9 +1,7 @@
 # **Additional features with risk and priority and story points  - (sprint 4)**
 
-![g2](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/ee960484-8b1c-456e-8bab-083bd87a65cb)
-![g3](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/0a9b0138-114e-42d6-bb45-28ea44f5f93f)
-![g4](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/bf9612a3-5ec4-47ae-8e83-791fe7f49ba4)
-
-
+![g8](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/974dfce4-c237-48e5-b7d4-3ffff5d54969)
+![g9](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/0e0ec16d-2fe9-4323-9b36-15f8e9e1fcbb)
+![g10](https://github.com/theOGCodeWitcher/error404Soen6011summer2023/assets/92034048/63927516-b329-46bf-abf1-205a55edae7d)
 
 
